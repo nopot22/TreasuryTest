@@ -1,0 +1,92 @@
+[
+    {
+        "brand_name": "OLD TOM DISTILLERY",
+        "class_type": "Kentucky Straight Bourbon Whiskey",
+        "alcohol_content": "45% Alc./Vol. (90 Proof)",
+        "net_contents": "750 mL",
+        "bottler_producer": "Old Tom Distillery Co., Louisville, KY",
+        "country_of_origin": "USA",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "STONE'S THROW",
+        "class_type": "Hard Cider",
+        "alcohol_content": "6.5% Alc./Vol.",
+        "net_contents": "12 fl oz",
+        "bottler_producer": "Stone's Throw Orchard Press, Seattle, WA",
+        "country_of_origin": "USA",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "CHATEAU DE LUMIERE",
+        "class_type": "Red Wine",
+        "alcohol_content": "13.5% Alc./Vol.",
+        "net_contents": "750 mL",
+        "bottler_producer": "Lumiere Vineyards, Bordeaux, France",
+        "country_of_origin": "France",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "HIGHLAND PEAT",
+        "class_type": "Single Malt Scotch Whisky",
+        "alcohol_content": "43% Alc./Vol.",
+        "net_contents": "700 mL",
+        "bottler_producer": "Highland Peat Distillers, Islay, Scotland",
+        "country_of_origin": "United Kingdom",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "NORDIC GLACIER",
+        "class_type": "Premium Vodka",
+        "alcohol_content": "40% Alc./Vol. (80 Proof)",
+        "net_contents": "1.0 L",
+        "bottler_producer": "Nordic Spirits AB, Helsinki, Finland",
+        "country_of_origin": "Finland",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "CASA DE ORO",
+        "class_type": "Reposado Tequila",
+        "alcohol_content": "40% Alc./Vol.",
+        "net_contents": "750 mL",
+        "bottler_producer": "Destileria de Oro, Jalisco, Mexico",
+        "country_of_origin": "Mexico",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "BAVARIAN HOPS",
+        "class_type": "German Pilsner Beer",
+        "alcohol_content": "5.2% Alc./Vol.",
+        "net_contents": "500 mL",
+        "bottler_producer": "Bavarian Hops Brauerei, Munich, Germany",
+        "country_of_origin": "Germany",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "SAPPHIRE WAVE",
+        "class_type": "London Dry Gin",
+        "alcohol_content": "47% Alc./Vol.",
+        "net_contents": "750 mL",
+        "bottler_producer": "Wave Distillery, London, UK",
+        "country_of_origin": "United Kingdom",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "PACIFIC HARBOR",
+        "class_type": "White Rum",
+        "alcohol_content": "40% Alc./Vol.",
+        "net_contents": "750 mL",
+        "bottler_producer": "Pacific Harbor Rum Co., San Diego, CA",
+        "country_of_origin": "USA",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    },
+    {
+        "brand_name": "AMBER FIELDS",
+        "class_type": "American Pale Ale",
+        "alcohol_content": "5.8% Alc./Vol.",
+        "net_contents": "12 fl oz",
+        "bottler_producer": "Amber Fields Brewing, Portland, OR",
+        "country_of_origin": "USA",
+        "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
+    }
+]

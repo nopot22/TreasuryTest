@@ -1,7 +1,7 @@
 [
     {
         "brand_name": "OLD TOM DISTILLERY",
-        "class_type": "Kentucky Straight Bourbon Whiskey",
+        "class_type": "KENTUCKY STRAIGHT BOURBON WHISKEY",
         "alcohol_content": "45% Alc./Vol. (90 Proof)",
         "net_contents": "750 mL",
         "bottler_producer": "Old Tom Distillery Co., Louisville, KY",
@@ -10,7 +10,7 @@
     },
     {
         "brand_name": "STONE'S THROW",
-        "class_type": "Hard Cider",
+        "class_type": "HARD CIDER",
         "alcohol_content": "6.5% Alc./Vol.",
         "net_contents": "12 fl oz",
         "bottler_producer": "Stone's Throw Orchard Press, Seattle, WA",
@@ -19,7 +19,7 @@
     },
     {
         "brand_name": "CHATEAU DE LUMIERE",
-        "class_type": "Red Wine",
+        "class_type": "RED WINE",
         "alcohol_content": "13.5% Alc./Vol.",
         "net_contents": "750 mL",
         "bottler_producer": "Lumiere Vineyards, Bordeaux, France",
@@ -28,7 +28,7 @@
     },
     {
         "brand_name": "HIGHLAND PEAT",
-        "class_type": "Single Malt Scotch Whisky",
+        "class_type": "SINGLE MALT SCOTCH WHISKY",
         "alcohol_content": "43% Alc./Vol.",
         "net_contents": "700 mL",
         "bottler_producer": "Highland Peat Distillers, Islay, Scotland",
@@ -37,7 +37,7 @@
     },
     {
         "brand_name": "NORDIC GLACIER",
-        "class_type": "Premium Vodka",
+        "class_type": "PREMIUM VODKA",
         "alcohol_content": "40% Alc./Vol. (80 Proof)",
         "net_contents": "1.0 L",
         "bottler_producer": "Nordic Spirits AB, Helsinki, Finland",
@@ -46,7 +46,7 @@
     },
     {
         "brand_name": "CASA DE ORO",
-        "class_type": "Reposado Tequila",
+        "class_type": "REPOSADO TEQUILA",
         "alcohol_content": "40% Alc./Vol.",
         "net_contents": "750 mL",
         "bottler_producer": "Destileria de Oro, Jalisco, Mexico",
@@ -55,7 +55,7 @@
     },
     {
         "brand_name": "BAVARIAN HOPS",
-        "class_type": "German Pilsner Beer",
+        "class_type": "GERMAN PILSNER BEER",
         "alcohol_content": "5.2% Alc./Vol.",
         "net_contents": "500 mL",
         "bottler_producer": "Bavarian Hops Brauerei, Munich, Germany",
@@ -64,7 +64,7 @@
     },
     {
         "brand_name": "SAPPHIRE WAVE",
-        "class_type": "London Dry Gin",
+        "class_type": "LONDON DRY GIN",
         "alcohol_content": "47% Alc./Vol.",
         "net_contents": "750 mL",
         "bottler_producer": "Wave Distillery, London, UK",
@@ -73,7 +73,7 @@
     },
     {
         "brand_name": "PACIFIC HARBOR",
-        "class_type": "White Rum",
+        "class_type": "WHITE RUM",
         "alcohol_content": "40% Alc./Vol.",
         "net_contents": "750 mL",
         "bottler_producer": "Pacific Harbor Rum Co., San Diego, CA",
@@ -81,12 +81,12 @@
         "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
     },
     {
-        "brand_name": "AMBER FIELDS",
-        "class_type": "American Pale Ale",
-        "alcohol_content": "5.8% Alc./Vol.",
-        "net_contents": "12 fl oz",
-        "bottler_producer": "Amber Fields Brewing, Portland, OR",
-        "country_of_origin": "USA",
+        "brand_name": "VELVET MEADOW",
+        "class_type": "IRISH CREAM LIQUEUR",
+        "alcohol_content": "17% Alc./Vol.",
+        "net_contents": "750 mL",
+        "bottler_producer": "Velvet Meadow Distillery, Dublin, Ireland",
+        "country_of_origin": "Ireland",
         "government_warning": "GOVERNMENT WARNING: (1) According to the Surgeon General, women should not drink alcoholic beverages during pregnancy because of the risk of birth defects. (2) Consumption of alcoholic beverages impairs your ability to drive a car or operate machinery, and may cause health problems."
     }
 ]

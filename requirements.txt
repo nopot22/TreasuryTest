@@ -1,0 +1,6 @@
+streamlit
+pandas
+easyocr
+rapidfuzz
+opencv-python-headless
+numpy

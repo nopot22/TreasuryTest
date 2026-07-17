@@ -3,9 +3,13 @@
 ## 1. Approach & System Architecture
 The portal is designed as a lightweight, locally run compliance engine aimed at reducing manual review bottlenecks. The technical pipeline executes in four stages:
 ```mermaid
-flowchart LR
-[User Input: JSON & Image] --> [Dynamic Filename Matching] ──(Verifies alignment/Builds Batch Pool) --> [Advanced Local OCR] ─────────(High-accuracy, multi-parameter extraction via EasyOCR)
---> [Text Normalization] ─────────(Regex cleaning & whitespace stripping) --> [Fuzzy Substring Search] ─────(RapidFuzz partial matching against structured keys) --> [Scannable Agent UI] ─────────(Transposed vertical layout for quick review)
+flowchart TD
+    A[User Input: JSON & Image] --> B[Dynamic Filename Matching]
+    B -->|Verifies Alignment & Builds Batch Pool| C[Advanced Local OCR]
+    C -->|High-Accuracy EasyOCR Parameter Extraction| D[Text Normalization]
+    D -->|Regex Cleaning & Whitespace Stripping| E[Fuzzy Substring Search]
+    E -->|RapidFuzz Partial Matching Against Keys| F[Scannable Agent UI]
+    F -->|Transposed Vertical Layout for Quick Review| G([End Audit])
 ```
 ### Key Methodologies
 *   **Flattened Character Pipeline:** Rather than attempting to map text fragments to structural bounding boxes—which breaks when label layouts shift—the architecture flattens all extracted OCR tokens into a singular string.
